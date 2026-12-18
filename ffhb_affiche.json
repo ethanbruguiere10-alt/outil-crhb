@@ -9,7 +9,7 @@
   "salle": "SALLE LUCIEN LACHAISE",
   "journee": 13,
   "photo": "16_IMG_1338.jpg",
-  "lu_a": "15:27",
+  "lu_a": "00:56",
   "ouverture": "N3 M : CALUIRE-RILLIEUX HANDBALL – USO NEVERS HB à 18:00",
   "logos_manquants": [],
   "partenaire": "tnc-engineering.png",
@@ -39,9 +39,9 @@
     "ouverture": true
    }
   ],
-  "fichier": "affiche_N1_2027-02-13_152724.png",
-  "fichier_a4": "affiche_N1_2027-02-13_152724_A4.png",
-  "fichier_pdf": "affiche_N1_2027-02-13_152724_A4.pdf",
+  "fichier": "affiche_N1_2027-02-13_005641.png",
+  "fichier_a4": "affiche_N1_2027-02-13_005641_A4.png",
+  "fichier_pdf": "affiche_N1_2027-02-13_005641_A4.pdf",
   "dossier": "/home/runner/work/outil-crhb/outil-crhb/visuels"
  },
  "dernieres_affiches": {
@@ -55,7 +55,7 @@
    "salle": "SALLE LUCIEN LACHAISE",
    "journee": 13,
    "photo": "16_IMG_1338.jpg",
-   "lu_a": "15:27",
+   "lu_a": "00:56",
    "ouverture": "N3 M : CALUIRE-RILLIEUX HANDBALL – USO NEVERS HB à 18:00",
    "logos_manquants": [],
    "partenaire": "tnc-engineering.png",
@@ -85,9 +85,9 @@
      "ouverture": true
     }
    ],
-   "fichier": "affiche_N1_2027-02-13_152724.png",
-   "fichier_a4": "affiche_N1_2027-02-13_152724_A4.png",
-   "fichier_pdf": "affiche_N1_2027-02-13_152724_A4.pdf",
+   "fichier": "affiche_N1_2027-02-13_005641.png",
+   "fichier_a4": "affiche_N1_2027-02-13_005641_A4.png",
+   "fichier_pdf": "affiche_N1_2027-02-13_005641_A4.pdf",
    "dossier": "/home/runner/work/outil-crhb/outil-crhb/visuels"
   },
   "cdf": {
