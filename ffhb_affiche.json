@@ -129,5 +129,40 @@
    "fichier_pdf": "affiche_CDF_2026-11-06_163208_A4.pdf",
    "dossier": "/home/runner/work/outil-crhb/outil-crhb/visuels"
   }
+ },
+ "ecran": {
+  "lu_a": "23:43",
+  "videos": [
+   {
+    "equipe": "N1",
+    "match": "CALUIRE-RILLIEUX HANDBALL – VILLEURBANNE HANDBALL ASSOCIATION",
+    "date": "2027-02-13",
+    "heure": "20:30",
+    "salle": "SALLE LUCIEN LACHAISE",
+    "fichier": "ecran_N1_2027-02-13.mp4",
+    "apercu": "ecran_N1_2027-02-13.jpg",
+    "logos_manquants": []
+   },
+   {
+    "equipe": "N3 M",
+    "match": "CALUIRE-RILLIEUX HANDBALL – USO NEVERS HB",
+    "date": "2027-02-13",
+    "heure": "18:00",
+    "salle": "SALLE LUCIEN LACHAISE",
+    "fichier": "ecran_N3M_2027-02-13.mp4",
+    "apercu": "ecran_N3M_2027-02-13.jpg",
+    "logos_manquants": []
+   },
+   {
+    "equipe": "N3 F",
+    "match": "CALUIRE RILLIEUX HANDBALL – HANDBALL CLUB DE LYON",
+    "date": "2027-01-09",
+    "heure": "20:30",
+    "salle": "SALLE LUCIEN LACHAISE",
+    "fichier": "ecran_N3F_2027-01-09.mp4",
+    "apercu": "ecran_N3F_2027-01-09.jpg",
+    "logos_manquants": []
+   }
+  ]
  }
 }
